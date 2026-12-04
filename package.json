@@ -1,0 +1,14 @@
+{
+  "name": "banco-dei-peccati-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server standalone per Il Banco dei Peccati (HTTP + WebSocket)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
